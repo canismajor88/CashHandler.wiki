@@ -4,6 +4,8 @@
 1. [Project-Preface](##Project-Preface)
 1. [Story-Of-Project](##Story-Of-Project)
    * [Who](###Who)
+   * [What](###What)
+   * [When](###When)
 1. References
 
 ## Project Preface:
