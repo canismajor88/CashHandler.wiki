@@ -33,7 +33,7 @@ The when of this project is not necessarily a set date but more like a stage in 
 ![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse3.mm.bing.net%2Fth%3Fid%3DOIP.0oZJXrCmmn_8DWGIxLQlXgAAAA%26pid%3DApi&f=1)
 
 ### Where:
-This project is also set to one place, such as Joe's hometown of Somewhereille, Mo. This product will be utilized anywhere a small business starts up and needs an extra hand with recording and managing cash transactions and other operations related to their cash registers.
+This project is also set to one place, such as Joe's hometown of Somewhereville, Mo. This product will be utilized anywhere a small business starts up and needs an extra hand with recording and managing cash transactions and other operations related to their cash registers.
 
 
 
