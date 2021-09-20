@@ -4,10 +4,10 @@
 1. Project Preface
 1. Story Of Project
    * Who
-   * Why
    * What
    * When
-
+   * Where
+   * Why
 ## Project Preface:
 * Project Title: Cash Management Tool
 * Team Leader: Caleb German
