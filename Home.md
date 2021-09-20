@@ -28,9 +28,13 @@ Joe has trained his employees many times on operating the cash register and clos
 Handling cash and the procedures and operations around it can be stressful for employees. If money gets misplaced or is mishandled, it could have significant ramifications for the employee and the business they are working at and in Joe's business especially starting out every cent counts and keeping organization matters. If cash gets handled correctly from the ground up, it offers one more task for Joe not to worry about.
 
 ### When:
-The when of this project is not necessarily a set date but more like a stage in a small business's life cycle. This app's focus is to help small businesses struggling with the way their cash is being handled and is geared more to being an existing infrastructure they can use while establishing a foothold in their respective community.
+The when of this project is not necessarily a set date but more like a stage in a small business's life cycle. This app's focus is to help small businesses struggling with the way their cash is being handled and is geared more to being an existing infrastructure they can use while establishing a foothold in their respective community. 
+
+![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse3.mm.bing.net%2Fth%3Fid%3DOIP.0oZJXrCmmn_8DWGIxLQlXgAAAA%26pid%3DApi&f=1)
 
 ### Where:
 This project is also set to one place, such as Joe's hometown of Somewhereille, Mo. This product will be utilized anywhere a small business starts up and needs an extra hand with recording and managing cash transactions and other operations related to their cash registers.
+
+
 
 
