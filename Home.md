@@ -1,11 +1,11 @@
 
 # Increment One Report
 ## Index:
-1. [Project-Preface](##Project-Preface)
-1. [Story-Of-Project](##Story-Of-Project)
-   * [Who](###Who)
-   * [What](###What)
-   * [When](###When)
+1. Project Preface
+1. Story Of Project
+   * Who
+   * What
+   * When
 1. References
 
 ## Project Preface:
