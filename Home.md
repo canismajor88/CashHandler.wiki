@@ -11,7 +11,7 @@
 ## Project Preface:
 * Project Title: Cash Management Tool
 * Team Leader: Caleb German
-* Team Members: Zack Halderwood, Alex Norris, Caleb German, Mohamad Abboud
+* Team Members: Zach Halderwood, Alex Norris, Caleb German, Mohamad Abboud
 
 ## Story Of Project:
 ### Who:
